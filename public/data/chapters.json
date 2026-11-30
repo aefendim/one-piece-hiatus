@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-23",
-    "latestChapter": 1200,
-    "totalChapters": 1200
+    "lastUpdated": "2026-11-30",
+    "latestChapter": 1201,
+    "totalChapters": 1201
   },
   "chapters": [
     {
@@ -8400,10 +8400,17 @@
     },
     {
       "number": 1200,
-      "title": "TBA",
+      "title": "Lily's Letter",
       "volume": null,
       "releaseDate": "2026-11-30",
       "wsjIssue": "2026 Issue 53"
+    },
+    {
+      "number": 1201,
+      "title": "TBA",
+      "volume": null,
+      "releaseDate": "2026-12-07",
+      "wsjIssue": "2027 Issue 1"
     }
   ]
 }
